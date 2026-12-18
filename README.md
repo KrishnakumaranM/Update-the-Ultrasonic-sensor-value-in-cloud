@@ -1,4 +1,6 @@
 # Update-the-Ultrasonic-sensor-value-in-Things Mate
+# Name M krishna kumaran 
+# Reg no 212224110033
 
 # AIM:
 To upload the Ultrasonic sensor value in the Things mate using Arduino controller.
